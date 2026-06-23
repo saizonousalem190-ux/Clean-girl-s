@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clean Girl's | Skincare Shop</title>
+    <style>
+        /* Styles de base style App Moderne */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #fcfbfa;
+            color: #333;
+        }
+
+        /* Barre de navigation supérieure */
+        header {
+            background-color: #ffffff;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #eee;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            color: #4a3b32; /* Ton neutre/skincare */
+        }
+
+        .search-bar {
+            flex: 0 1 400px;
+            margin: 0 15px;
+        }
+
+        .search-bar input {
+            width: 100%;
+            padding: 10px 15px;
+            border: 1px solid #ddd;
+            border-radius: 20px;
+            outline: none;
+            background-color: #f5f5f5;
+        }
+
+        .nav-actions {
+            display: flex;
+            gap: 15px;
+        }
+
+        .btn-nav {
+            background: none;
+            border: none;
+            font-size: 15px;
+            cursor: pointer;
+            color: #555;
+            font-weight: 500;
+        }
+
+        /* Conteneur Principal */
+        main {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            font-size: 24px;
+            margin-bottom: 20px;
+            color: #4a3b32;
+        }
+
+        /* Grille de Produits style Target */
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .product-card {
+            background: white;
+            border: 1px solid #eaeaea;
+            border-radius: 12px;
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+            transition: transform 0.2s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .product-image-placeholder {
+            width: 100%;
+            height: 200px;
+            background-color: #f7f3f0; /* Fond doux pour le skincare */
+            border-radius: 8px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #aaa;
+        }
+
+        .product-tag {
+            position: absolute;
+            top: 25px;
+            left: 25px;
+            background-color: #e6dfd9;
+            color: #4a3b32;
+            padding: 4px 10px;
+            font-size: 11px;
+            font-weight: bold;
+            border-radius: 20px;
+            text-transform: uppercase;
+        }
+
+        .product-info h3 {
+            font-size: 16px;
+            margin-bottom: 5px;
+            color: #222;
+        }
+
+        .product-price {
+            font-size: 18px;
+            font-weight: bold;
+            color: #4a3b32;
+            margin: 10px 0;
+        }
+
+        /* Bouton d'action ergonomique */
+        .add-to-cart-btn {
+            background-color: #4a3b32; /* Couleur principale à changer selon ses goûts */
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 20px;
+            font-weight: 600;
+            cursor: pointer;
+            width: 100%;
+            transition: background 0.2s;
+        }
+
+        .add-to-cart-btn:hover {
+            background-color: #635044;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Clean Girl's</div>
+        <div class="search-bar">
+            <input type="text" placeholder="Rechercher un produit, une routine...">
+        </div>
+        <div class="nav-actions">
+            <button class="btn-nav">Mon Compte 👤</button>
+            <button class="btn-nav">Panier 🛒 (0)</button>
+        </div>
+    </header>
+
+    <main>
+        <h2 class="section-title">Les Essentiels Skincare</h2>
+        
+        <div class="products-grid">
+            <div class="product-card">
+                <span class="product-tag">TikTok Viral</span>
+                <div class="product-image-placeholder">Image Produit</div>
+                <div class="product-info">
+                    <h3>Glow Serum - Éclat Intense</h3>
+                    <div class="product-price">19,99 €</div>
+                </div>
+                <button class="add-to-cart-btn">Ajout rapide</button>
+            </div>
+
+            <div class="product-card">
+                <span class="product-tag">Best Seller</span>
+                <div class="product-image-placeholder">Image Produit</div>
+                <div class="product-info">
+                    <h3>Mousse Nettoyante Douce</h3>
+                    <div class="product-price">14,50 €</div>
+                </div>
+                <button class="add-to-cart-btn">Ajout rapide</button>
+            </div>
+
+            <div class="product-card">
+                <span class="product-tag">Nouveau</span>
+                <div class="product-image-placeholder">Image Produit</div>
+                <div class="product-info">
+                    <h3>Crème Barrière Hydratante</h3>
+                    <div class="product-price">22,00 €</div>
+                </div>
+                <button class="add-to-cart-btn">Ajout rapide</button>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clean Girl's | Skincare Shop</title>
+    <style>
+        /* Styles de base style App Moderne */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #fcfbfa;
+            color: #333;
+        }
+
+        /* Barre de navigation supérieure */
+        header {
+            background-color: #ffffff;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #eee;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            color: #4a3b32;
+        }
+
+        .search-bar {
+            flex: 0 1 400px;
+            margin: 0 15px;
+        }
+
+        .search-bar input {
+            width: 100%;
+            padding: 10px 15px;
+            border: 1px solid #ddd;
+            border-radius: 20px;
+            outline: none;
+            background-color: #f5f5f5;
+        }
+
+        .nav-actions {
+            display: flex;
+            gap: 15px;
+        }
+
+        .btn-nav {
+            background: none;
+            border: none;
+            font-size: 15px;
+            cursor: pointer;
+            color: #555;
+            font-weight: 500;
+        }
+
+        /* Conteneur Principal */
+        main {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            font-size: 24px;
+            margin-bottom: 20px;
+            color: #4a3b32;
+        }
+
+        /* Grille de Produits */
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .product-card {
+            background: white;
+            border: 1px solid #eaeaea;
+            border-radius: 12px;
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+            transition: transform 0.2s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .product-image-placeholder {
+            width: 100%;
+            height: 200px;
+            background-color: #f7f3f0;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #aaa;
+        }
+
+        .product-tag {
+            position: absolute;
+            top: 25px;
+            left: 25px;
+            background-color: #e6dfd9;
+            color: #4a3b32;
+            padding: 4px 10px;
+            font-size: 11px;
+            font-weight: bold;
+            border-radius: 20px;
+            text-transform: uppercase;
+        }
+
+        .product-info h3 {
+            font-size: 16px;
+            margin-bottom: 5px;
+            color: #222;
+        }
+
+        .product-price {
+            font-size: 18px;
+            font-weight: bold;
+            color: #4a3b32;
+            margin: 10px 0;
+        }
+
+        .add-to-cart-btn {
+            background-color: #4a3b32;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 20px;
+            font-weight: 600;
+            cursor: pointer;
+            width: 100%;
+            transition: background 0.2s;
+        }
+
+        .add-to-cart-btn:hover {
+            background-color: #635044;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Clean Girl's</div>
+        <div class="search-bar">
+            <input type="text" placeholder="Rechercher un produit...">
+        </div>
+        <div class="nav-actions">
+            <button class="btn-nav">Mon Compte 👤</button>
+            <button class="btn-nav" id="cart-button">Panier 🛒 (<span id="cart-count">0</span>)</button>
+        </div>
+    </header>
+
+    <main>
+        <h2 class="section-title">Les Essentiels Skincare</h2>
+        
+        <div class="products-grid">
+            <div class="product-card">
+                <span class="product-tag">TikTok Viral</span>
+                <div class="product-image-placeholder">Image</div>
+                <div class="product-info">
+                    <h3>Glow Serum - Éclat Intense</h3>
+                    <div class="product-price">19.99 €</div>
+                </div>
+                <button class="add-to-cart-btn" onclick="ajouterAuPanier('Glow Serum', 19.99)">Ajout rapide</button>
+            </div>
+
+            <div class="product-card">
+                <span class="product-tag">Best Seller</span>
+                <div class="product-image-placeholder">Image</div>
+                <div class="product-info">
+                    <h3>Mousse Nettoyante Douce</h3>
+                    <div class="product-price">14.50 €</div>
+                </div>
+                <button class="add-to-cart-btn" onclick="ajouterAuPanier('Mousse Nettoyante', 14.50)">Ajout rapide</button>
+            </div>
+
+            <div class="product-card">
+                <span class="product-tag">Nouveau</span>
+                <div class="product-image-placeholder">Image</div>
+                <div class="product-info">
+                    <h3>Crème Barrière Hydratante</h3>
+                    <div class="product-price">22.00 €</div>
+                </div>
+                <button class="add-to-cart-btn" onclick="ajouterAuPanier('Crème Barrière', 22.00)">Ajout rapide</button>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        // Logique du panier
+        let panier = [];
+        let totalArticles = 0;
+
+        function ajouterAuPanier(nomProduit, prix) {
+            panier.push({ nom: nomProduit, prix: prix });
+            totalArticles = panier.length;
+            
+            // Met à jour l'affichage du nombre d'articles dans le header
+            document.getElementById('cart-count').innerText = totalArticles;
+            
+            alert(nomProduit + " a été ajouté au panier !");
+        }
+    </script>
+
+</body><!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clean Girl's | Skincare Shop</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #fcfbfa;
+            color: #333;
+        }
+
+        header {
+            background-color: #ffffff;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #eee;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            color: #4a3b32;
+        }
+
+        .search-bar {
+            flex: 0 1 400px;
+            margin: 0 15px;
+        }
+
+        .search-bar input {
+            width: 100%;
+            padding: 10px 15px;
+            border: 1px solid #ddd;
+            border-radius: 20px;
+            outline: none;
+            background-color: #f5f5f5;
+        }
+
+        .nav-actions {
+            display: flex;
+            gap: 15px;
+        }
+
+        .btn-nav {
+            background: none;
+            border: none;
+            font-size: 15px;
+            cursor: pointer;
+            color: #555;
+            font-weight: 500;
+        }
+
+        main {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            font-size: 24px;
+            margin-bottom: 20px;
+            color: #4a3b32;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .product-card {
+            background: white;
+            border: 1px solid #eaeaea;
+            border-radius: 12px;
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+            transition: transform 0.2s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .product-image-placeholder {
+            width: 100%;
+            height: 200px;
+            background-color: #f7f3f0;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #aaa;
+        }
+
+        .product-tag {
+            position: absolute;
+            top: 25px;
+            left: 25px;
+            background-color: #e6dfd9;
+            color: #4a3b32;
+            padding: 4px 10px;
+            font-size: 11px;
+            font-weight: bold;
+            border-radius: 20px;
+            text-transform: uppercase;
+        }
+
+        .product-info h3 {
+            font-size: 16px;
+            margin-bottom: 5px;
+            color: #222;
+        }
+
+        .product-price {
+            font-size: 18px;
+            font-weight: bold;
+            color: #4a3b32;
+            margin: 10px 0;
+        }
+
+        .add-to-cart-btn {
+            background-color: #4a3b32;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 20px;
+            font-weight: 600;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        /* --- STYLES COMPTE CLIENT (MODAL) --- */
+        .auth-modal {
+            display: none; 
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.4);
+            z-index: 200;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal-content {
+            background-color: white;
+            padding: 30px;
+            border-radius: 16px;
+            width: 90%;
+            max-width: 400px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            position: relative;
+        }
+
+        .close-btn {
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            font-size: 22px;
+            cursor: pointer;
+            color: #aaa;
+        }
+
+        .modal-content h2 {
+            margin-bottom: 20px;
+            color: #4a3b32;
+            font-size: 22px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-size: 14px;
+            color: #666;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            outline: none;
+        }
+
+        .auth-submit-btn {
+            background-color: #4a3b32;
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 20px;
+            width: 100%;
+            font-weight: 600;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .switch-auth {
+            text-align: center;
+            margin-top: 15px;
+            font-size: 13px;
+            color: #666;
+        }
+
+        .switch-auth a {
+            color: #4a3b32;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Clean Girl's</div>
+        <div class="search-bar">
+            <input type="text" placeholder="Rechercher un produit...">
+        </div>
+        <div class="nav-actions">
+            <button class="btn-nav" onclick="ouvrirModal()">Mon Compte 👤</button>
+            <button class="btn-nav">Panier 🛒 (<span id="cart-count">0</span>)</button>
+        </div>
+    </header>
+
+    <div class="auth-modal" id="authModal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="fermerModal()">&times;</span>
+            <h2 id="modal-title">Connexion</h2>
+            
+            <form onsubmit="gererAuthentification(event)">
+                <div class="form-group">
+                    <label>Adresse e-mail</label>
+                    <input type="email" required placeholder="exemple@mail.com">
+                </div>
+                <div class="form-group">
+                    <label>Mot de passe</label>
+                    <input type="password" required placeholder="••••••••">
+                </div>
+                <button type="submit" class="auth-submit-btn" id="btn-submit">Se connecter</button>
+            </form>
+            
+            <div class="switch-auth">
+                <p id="switch-text">Pas encore de compte ? <a href="#" onclick="basculerMode(event)">Créer un compte</a></p>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <h2 class="section-title">Les Essentiels Skincare</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <span class="product-tag">TikTok Viral</span>
+                <div class="product-image-placeholder">Image</div>
+                <div class="product-info">
+                    <h3>Glow Serum - Éclat Intense</h3>
+                    <div class="product-price">19.99 €</div>
+                </div>
+                <button class="add-to-cart-btn" onclick="ajouterAuPanier('Glow Serum', 19.99)">Ajout rapide</button>
+            </div>
+            <div class="product-card">
+                <span class="product-tag">Best Seller</span>
+                <div class="product-image-placeholder">Image</div>
+                <div class="product-info">
+                    <h3>Mousse Nettoyante Douce</h3>
+                    <div class="product-price">14.50 €</div>
+                </div>
+                <button class="add-to-cart-btn" onclick="ajouterAuPanier('Mousse Nettoyante', 14.50)">Ajout rapide</button>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        let panier = [];
+        let estModeConnexion = true;
+
+        function ajouterAuPanier(nomProduit, prix) {
+            panier.push({ nom: nomProduit, prix: prix });
+            document.getElementById('cart-count').innerText = panier.length;
+            alert(nomProduit + " ajouté !");
+        }
+
+        // Fonctions pour gérer l'affichage de la fenêtre de connexion
+        function ouvrirModal() {
+            document.getElementById('authModal').style.display = 'flex';
+        }
+
+        function fermerModal() {
+            document.getElementById('authModal').style.display = 'none';
+        }
+
+        function basculerMode(e) {
+            e.preventDefault();
+            estModeConnexion = !estModeConnexion;
+            
+            const titre = document.getElementById('modal-title');
+            const bouton = document.getElementById('btn-submit');
+            const texteBascule = document.getElementById('switch-text');
+
+            if (estModeConnexion) {
+                titre.innerText = "Connexion";
+                bouton.innerText = "Se connecter";
+                texteBascule.innerHTML = 'Pas encore de compte ? <a href="#" onclick="basculerMode(event)">Créer un compte</a>';
+            } else {
+                titre.innerText = "Inscription";
+                bouton.innerText = "Créer mon compte";
+                texteBascule.innerHTML = 'Déjà un compte ? <a href="#" onclick="basculerMode(event)">Se connecter</a>';
+            }
+        }
+
+        function gererAuthentification(e) {
+            e.preventDefault();
+            if (estModeConnexion) {
+                alert("Connexion réussie !");
+            } else {
+                alert("Compte créé avec succès !");
+            }
+            fermerModal();
+        }
+    </script>
+</body>
+</html></html>
